@@ -1,11 +1,16 @@
-@import './scss/functions';
-@import './scss/variables';
+@import './functions';
+@import './variables';
 
 
-$h7-font-size:  $font-size-base * 0.75 !default;
-$h8-font-size:  $font-size-base * 0.5 !default;
-$h9-font-size:  $font-size-base * 0.25 !default;
-$h10-font-size: $font-size-base * 0.125 !default;
+$btn-padding-y-lg: 0.75rem;
+$btn-padding-x-lg: 2.5rem;
+
+$grid-gutter-width: 0.5rem;
+
+$h7-font-size: $font-size-base * 0.9 !default;
+$h8-font-size: $font-size-base * 0.8 !default;
+$h9-font-size: $font-size-base * 0.7 !default;
+$h10-font-size: $font-size-base * 0.55 !default;
 
 $new-font-sizes: (
   7: $h7-font-size,
@@ -15,3 +20,43 @@ $new-font-sizes: (
 );
 
 $font-sizes: map-merge($font-sizes, $new-font-sizes);
+
+
+$new-border-widths: (
+ 6: 6px,
+  7: 7px,
+  8: 8px,
+  9: 9px,
+  10: 10px
+);
+
+$border-widths: map-merge($border-widths, $new-border-widths);
+
+
+$card-bg: $gray-800;
+$card-color: $info;
+
+$danger: #ff0077;
+$info:   #00ffea;
+$light:  #f3eeff;
+
+
+$new-theme-colors: (
+  'primary': $new-primary,
+  'secondary': $new-secondary,
+  'giorgio': $giorgio,
+);
+
+
+$theme-colors: (
+  "primary":    $primary,
+  "secondary":  $secondary,
+  "success":    $success,
+  "info":       $info,
+  "warning":    $warning,
+  "danger":     $danger,
+  "light":      $light,
+  "dark":       $dark
+) !default;
+
+@import './bootstrap.scss';
